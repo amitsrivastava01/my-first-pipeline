@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from my first pipeline!"
+    return "Goodbye from my first pipeline!"
 
 @app.route("/health")
 def health():
